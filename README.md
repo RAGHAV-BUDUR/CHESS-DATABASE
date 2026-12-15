@@ -1,5 +1,7 @@
 # ChessBase — A Chess Game Database & Move-Based Search Platform
 
+See the [implementation guide](docs/IMPLEMENTATION.md) for the file structure and a walkthrough of the code.
+
 > **DBMS Experiential Learning — Level 3 Project**  
 > **Department of Computer Science & Engineering**
 
