@@ -2,6 +2,8 @@
 
 See the [implementation guide](docs/IMPLEMENTATION.md) for the file structure and a walkthrough of the code.
 
+Download the [10-page Word implementation guide](docs/implementation-guide.docx).
+
 > **DBMS Experiential Learning — Level 3 Project**  
 > **Department of Computer Science & Engineering**
 
